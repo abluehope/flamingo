@@ -1,0 +1,132 @@
+.select-showcase {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--spacing-xxl) var(--spacing-lg);
+}
+
+.select-showcase h1 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.select-section {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.select-section h2 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.select-section h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-h4);
+}
+
+.select-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.select-demo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.select-demo-label {
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+/* Hover demo - CSS hack to show hover state */
+.hover-demo .flamingo-select-wrapper {
+  border-color: var(--color-text-secondary);
+}
+
+/* Examples */
+.examples-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.example-box {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.example-box h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-bold);
+}
+
+.example-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.form-result,
+.filter-result {
+  margin-top: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: #f9f9f9;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+}
+
+.form-result p,
+.filter-result p {
+  margin-bottom: var(--spacing-xs);
+}
+
+.form-result p:last-child,
+.filter-result p:last-child {
+  margin-bottom: 0;
+}
+
+.example-filter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.helper-text {
+  margin-top: var(--spacing-sm);
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+}
+
+/* Code Examples */
+.code-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.code-example {
+  background: #f9f9f9;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+}
+
+.code-example h4 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+}
+
+.code-example pre {
+  background: var(--color-text-primary);
+  color: #90EE90;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  font-size: var(--font-size-sub-content);
+  line-height: var(--line-height-normal);
+}
+

@@ -1,0 +1,283 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "name": "Flamingo Design System",
+  "version": "1.0.0",
+  "description": "Flamingo 디자인 시스템의 모든 디자인 토큰",
+  "tokens": {
+    "colors": {
+      "brand": {
+        "primary": {
+          "value": "#FF2773",
+          "type": "color",
+          "description": "브랜드 메인 컬러"
+        },
+        "primaryLight": {
+          "value": "#FF4D95",
+          "type": "color",
+          "description": "브랜드 메인 컬러 밝은 버전"
+        },
+        "secondary": {
+          "value": "#2B1E70",
+          "type": "color",
+          "description": "브랜드 보조 컬러"
+        },
+        "secondaryLight": {
+          "value": "#252D9B",
+          "type": "color",
+          "description": "브랜드 보조 컬러 밝은 버전"
+        }
+      },
+      "text": {
+        "primary": {
+          "value": "#190134",
+          "type": "color",
+          "description": "기본 텍스트 컬러"
+        },
+        "secondary": {
+          "value": "#685879",
+          "type": "color",
+          "description": "보조 텍스트 컬러"
+        },
+        "tertiary": {
+          "value": "#B3ABBC",
+          "type": "color",
+          "description": "3차 텍스트 컬러"
+        },
+        "success": {
+          "value": "#5CC689",
+          "type": "color",
+          "description": "성공 메시지 텍스트 컬러"
+        },
+        "error": {
+          "value": "#EE7D52",
+          "type": "color",
+          "description": "에러 메시지 텍스트 컬러"
+        },
+        "white": {
+          "value": "#FFFFFF",
+          "type": "color",
+          "description": "흰색 텍스트 컬러"
+        },
+        "link": {
+          "value": "#252D9B",
+          "type": "color",
+          "description": "링크 텍스트 컬러"
+        }
+      },
+      "element": {
+        "primary": {
+          "value": "#FFFFFF",
+          "type": "color",
+          "description": "기본 UI 요소 컬러"
+        },
+        "secondary": {
+          "value": "#685879",
+          "type": "color",
+          "description": "보조 UI 요소 컬러"
+        },
+        "tertiary": {
+          "value": "#B3ABBC",
+          "type": "color",
+          "description": "3차 UI 요소 컬러"
+        },
+        "success": {
+          "value": "#5CC689",
+          "type": "color",
+          "description": "성공 상태 UI 요소 컬러"
+        },
+        "error": {
+          "value": "#EE7D52",
+          "type": "color",
+          "description": "에러 상태 UI 요소 컬러"
+        },
+        "neutral": {
+          "value": "#EAEAEA",
+          "type": "color",
+          "description": "중립 UI 요소 컬러"
+        },
+        "overlay": {
+          "value": "rgba(43, 30, 112, 0.8)",
+          "type": "color",
+          "description": "오버레이 UI 요소 컬러"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": {
+        "primary": {
+          "value": "'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif",
+          "type": "fontFamily",
+          "description": "기본 폰트 패밀리"
+        }
+      },
+      "fontSize": {
+        "h1": {
+          "value": "32px",
+          "type": "fontSize",
+          "description": "Heading 1 크기"
+        },
+        "h2": {
+          "value": "24px",
+          "type": "fontSize",
+          "description": "Heading 2 크기"
+        },
+        "h3": {
+          "value": "20px",
+          "type": "fontSize",
+          "description": "Heading 3 크기"
+        },
+        "h4": {
+          "value": "16px",
+          "type": "fontSize",
+          "description": "Heading 4 크기"
+        },
+        "h5": {
+          "value": "14px",
+          "type": "fontSize",
+          "description": "Heading 5 크기"
+        },
+        "h6": {
+          "value": "12px",
+          "type": "fontSize",
+          "description": "Heading 6 크기"
+        },
+        "mainContent": {
+          "value": "16px",
+          "type": "fontSize",
+          "description": "메인 콘텐츠 크기"
+        },
+        "subContent": {
+          "value": "14px",
+          "type": "fontSize",
+          "description": "서브 콘텐츠 크기"
+        },
+        "tinyContent": {
+          "value": "12px",
+          "type": "fontSize",
+          "description": "작은 콘텐츠 크기"
+        },
+        "paragraph": {
+          "value": "16px",
+          "type": "fontSize",
+          "description": "본문 단락 크기"
+        }
+      },
+      "fontWeight": {
+        "regular": {
+          "value": 400,
+          "type": "fontWeight",
+          "description": "일반 굵기"
+        },
+        "bold": {
+          "value": 700,
+          "type": "fontWeight",
+          "description": "굵은 굵기"
+        },
+        "heavy": {
+          "value": 900,
+          "type": "fontWeight",
+          "description": "매우 굵은 굵기"
+        }
+      },
+      "lineHeight": {
+        "tight": {
+          "value": 1.4,
+          "type": "lineHeight",
+          "description": "좁은 행간 (UI, Headings)"
+        },
+        "normal": {
+          "value": 1.6,
+          "type": "lineHeight",
+          "description": "일반 행간 (Body, Paragraph)"
+        }
+      }
+    },
+    "spacing": {
+      "xs": {
+        "value": "4px",
+        "type": "spacing",
+        "description": "매우 작은 간격"
+      },
+      "sm": {
+        "value": "8px",
+        "type": "spacing",
+        "description": "작은 간격"
+      },
+      "md": {
+        "value": "16px",
+        "type": "spacing",
+        "description": "중간 간격"
+      },
+      "lg": {
+        "value": "24px",
+        "type": "spacing",
+        "description": "큰 간격"
+      },
+      "xl": {
+        "value": "32px",
+        "type": "spacing",
+        "description": "매우 큰 간격"
+      },
+      "xxl": {
+        "value": "48px",
+        "type": "spacing",
+        "description": "초대형 간격"
+      }
+    },
+    "borderRadius": {
+      "sm": {
+        "value": "4px",
+        "type": "borderRadius",
+        "description": "작은 모서리 둥글기"
+      },
+      "md": {
+        "value": "8px",
+        "type": "borderRadius",
+        "description": "중간 모서리 둥글기"
+      },
+      "lg": {
+        "value": "12px",
+        "type": "borderRadius",
+        "description": "큰 모서리 둥글기"
+      },
+      "full": {
+        "value": "9999px",
+        "type": "borderRadius",
+        "description": "완전히 둥근 모서리"
+      }
+    },
+    "shadows": {
+      "bottom1": {
+        "value": "0px 2px 10px 0px rgba(25, 1, 52, 0.12)",
+        "type": "boxShadow",
+        "description": "하단 그림자 1단계 (약한 그림자)"
+      },
+      "bottom2": {
+        "value": "0px 4px 10px 0px rgba(25, 1, 52, 0.16)",
+        "type": "boxShadow",
+        "description": "하단 그림자 2단계 (강한 그림자)"
+      },
+      "top1": {
+        "value": "0px -2px 10px 0px rgba(25, 1, 52, 0.12)",
+        "type": "boxShadow",
+        "description": "상단 그림자 1단계 (약한 그림자)"
+      },
+      "top2": {
+        "value": "0px -4px 10px 0px rgba(25, 1, 52, 0.16)",
+        "type": "boxShadow",
+        "description": "상단 그림자 2단계 (강한 그림자)"
+      },
+      "borderBottom": {
+        "value": "inset 0px -1px 0px 0px #EAEAEA",
+        "type": "boxShadow",
+        "description": "하단 테두리 (inset shadow)"
+      },
+      "borderTop": {
+        "value": "inset 0px 1px 0px 0px #EAEAEA",
+        "type": "boxShadow",
+        "description": "상단 테두리 (inset shadow)"
+      }
+    }
+  }
+}
+

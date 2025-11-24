@@ -1,0 +1,141 @@
+.radio-showcase {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--spacing-xxl) var(--spacing-lg);
+}
+
+.radio-showcase h1 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.radio-section {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.radio-section h2 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.radio-section h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Demo Grid */
+.radio-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.radio-demo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg);
+  background: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.radio-demo-label {
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin: 0;
+}
+
+/* Hover demo - CSS hack to show hover state */
+.hover-demo .flamingo-radio__circle {
+  border-color: var(--color-text-secondary);
+}
+
+/* Examples */
+.radio-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.radio-example-box {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.radio-example-box h3 {
+  margin-bottom: var(--spacing-md);
+}
+
+.radio-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.radio-list-horizontal {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+
+.selected-value {
+  margin-top: var(--spacing-md);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: #f0f0f0;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+}
+
+/* Large Examples Container */
+.examples-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.example-box {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.example-box h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Code Examples */
+.code-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.code-example {
+  background: #f9f9f9;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+}
+
+.code-example h4 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+}
+
+.code-example pre {
+  background: var(--color-text-primary);
+  color: #90EE90;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  font-size: var(--font-size-sub-content);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+

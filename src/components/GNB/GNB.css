@@ -1,0 +1,223 @@
+/**
+ * Flamingo Design System - GNB Styles
+ * 글로벌 네비게이션 바 스타일
+ */
+
+.flamingo-gnb {
+  height: 52px;
+  background-color: var(--color-element-primary);
+  border-bottom: 1px solid var(--color-element-neutral);
+  position: relative;
+  width: 100%;
+}
+
+.flamingo-gnb__container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Logo */
+.flamingo-gnb__logo {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  transition: opacity 0.2s;
+  outline: none;
+}
+
+.flamingo-gnb__logo:hover {
+  opacity: 0.8;
+}
+
+.flamingo-gnb__logo:focus {
+  outline: none;
+}
+
+.flamingo-gnb__logo:focus-visible {
+  outline: none;
+}
+
+.flamingo-gnb__default-logo {
+  width: 36px;
+  height: 36px;
+}
+
+/* Menu */
+.flamingo-gnb__menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.flamingo-gnb__menu::-webkit-scrollbar {
+  display: none;
+}
+
+.flamingo-gnb__menu-list-item {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.flamingo-gnb__menu-item {
+  display: block;
+  height: auto;
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-brand-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  position: relative;
+  outline: none;
+  text-decoration: none;
+}
+
+.flamingo-gnb__menu-item:hover {
+  color: var(--color-brand-primary);
+}
+
+.flamingo-gnb__menu-item:active {
+  opacity: 0.7;
+}
+
+.flamingo-gnb__menu-item:focus {
+  outline: none;
+}
+
+.flamingo-gnb__menu-item:focus-visible {
+  outline: none;
+}
+
+.flamingo-gnb__menu-item--active {
+  color: var(--color-brand-primary);
+}
+
+.flamingo-gnb__menu-item--active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 12px;
+  right: 12px;
+  height: 2px;
+  background: var(--color-brand-primary);
+}
+
+/* User Menu */
+.flamingo-gnb__user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 8px 16px;
+  background: var(--color-element-primary);
+  border: 1px solid var(--color-element-neutral);
+  border-radius: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-left: 16px;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.flamingo-gnb__user:hover {
+  border-color: var(--color-text-tertiary);
+  background: #f5f5f5;
+}
+
+.flamingo-gnb__user:active {
+  transform: scale(0.98);
+}
+
+.flamingo-gnb__user:focus {
+  outline: none;
+}
+
+.flamingo-gnb__user:focus-visible {
+  outline: none;
+}
+
+.flamingo-gnb__user-name {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-brand-secondary);
+  white-space: nowrap;
+}
+
+.flamingo-gnb__user-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-brand-secondary);
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .flamingo-gnb__container {
+    padding: 0 12px;
+  }
+
+  .flamingo-gnb__logo {
+    margin-right: 12px;
+  }
+
+  .flamingo-gnb__menu {
+    gap: 6px;
+  }
+
+  .flamingo-gnb__menu-list-item {
+    flex-shrink: 0;
+  }
+
+  .flamingo-gnb__menu-item {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .flamingo-gnb__menu-item--active::after {
+    left: 10px;
+    right: 10px;
+  }
+
+  .flamingo-gnb__user {
+    margin-left: 12px;
+    padding: 8px 12px;
+  }
+
+  .flamingo-gnb__user-name {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .flamingo-gnb__user-name {
+    display: none;
+  }
+
+  .flamingo-gnb__user {
+    padding: 8px;
+  }
+}
+

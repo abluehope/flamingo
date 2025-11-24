@@ -1,0 +1,142 @@
+/**
+ * Flamingo Design System - Radio Styles
+ * 라디오 버튼 컴포넌트 스타일
+ */
+
+.flamingo-radio-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.flamingo-radio-container--error .flamingo-radio__circle {
+  border-color: var(--color-element-error);
+}
+
+/* Wrapper (Label) */
+.flamingo-radio-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  cursor: pointer;
+  user-select: none;
+}
+
+.flamingo-radio-wrapper--disabled {
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+/* Hidden Native Radio */
+.flamingo-radio {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Custom Radio Circle */
+.flamingo-radio__circle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  background-color: var(--color-element-primary);
+  border: 1px solid var(--color-text-tertiary);
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+/* Inner Circle (Selected Indicator) */
+.flamingo-radio__inner {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-brand-primary);
+  transform: scale(0);
+  transition: transform 0.2s ease;
+}
+
+/* Hover State */
+.flamingo-radio-wrapper:hover:not(.flamingo-radio-wrapper--disabled) .flamingo-radio__circle {
+  border-color: var(--color-text-secondary);
+}
+
+/* Checked State */
+.flamingo-radio:checked ~ .flamingo-radio__circle {
+  border-width: 6px;
+  border-color: var(--color-brand-primary);
+}
+
+.flamingo-radio:checked ~ .flamingo-radio__circle .flamingo-radio__inner {
+  transform: scale(1);
+}
+
+/* Disabled State */
+.flamingo-radio:disabled ~ .flamingo-radio__circle {
+  background-color: var(--color-element-neutral);
+  border-color: var(--color-text-tertiary);
+  cursor: not-allowed;
+}
+
+/* Disabled + Checked */
+.flamingo-radio:disabled:checked ~ .flamingo-radio__circle {
+  background-color: var(--color-element-neutral);
+  border-width: 6px;
+  border-color: var(--color-text-tertiary);
+}
+
+.flamingo-radio:disabled:checked ~ .flamingo-radio__circle .flamingo-radio__inner {
+  background-color: var(--color-text-tertiary);
+}
+
+/* Focus State */
+.flamingo-radio:focus-visible ~ .flamingo-radio__circle {
+  outline: 2px solid var(--color-brand-primary);
+  outline-offset: 2px;
+}
+
+/* Label */
+.flamingo-radio__label {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+}
+
+.flamingo-radio-wrapper--disabled .flamingo-radio__label {
+  color: var(--color-text-tertiary);
+}
+
+/* Error Message */
+.flamingo-radio__error-message {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  color: var(--color-element-error);
+  line-height: var(--line-height-tight);
+  margin: 0;
+  padding-left: calc(20px + var(--spacing-sm));
+}
+
+/* Animation */
+@keyframes radioCheck {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.flamingo-radio:checked ~ .flamingo-radio__circle .flamingo-radio__inner {
+  animation: radioCheck 0.2s ease;
+}
+

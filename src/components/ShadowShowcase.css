@@ -1,0 +1,199 @@
+.shadow-showcase {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--spacing-xxl) var(--spacing-lg);
+}
+
+.shadow-showcase h1 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-main-content);
+  margin-bottom: var(--spacing-xxl);
+}
+
+.shadow-section {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.shadow-section h2 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.section-description {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sub-content);
+  margin-bottom: var(--spacing-lg);
+}
+
+.shadow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.shadow-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.shadow-card {
+  background: white;
+  border-radius: var(--radius-sm);
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shadow-card-content {
+  text-align: center;
+}
+
+.shadow-name {
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+}
+
+/* Shadow Classes */
+.shadow-bottom-1 {
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.shadow-bottom-2 {
+  box-shadow: var(--shadow-bottom-2);
+}
+
+.shadow-top-1 {
+  box-shadow: var(--shadow-top-1);
+}
+
+.shadow-top-2 {
+  box-shadow: var(--shadow-top-2);
+}
+
+.shadow-border-bottom {
+  box-shadow: var(--shadow-border-bottom);
+}
+
+.shadow-border-top {
+  box-shadow: var(--shadow-border-top);
+}
+
+/* Shadow Info */
+.shadow-info {
+  padding: var(--spacing-md);
+  background: #f9f9f9;
+  border-radius: var(--radius-sm);
+}
+
+.shadow-description {
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.shadow-value {
+  display: block;
+  font-size: var(--font-size-tiny-content);
+  color: var(--color-text-secondary);
+  font-family: 'Courier New', monospace;
+  background: white;
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* Examples */
+.examples-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.example-box {
+  background: #f9f9f9;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+}
+
+.example-box h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-h4);
+}
+
+.example-card {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.example-card h4 {
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-size-main-content);
+}
+
+.example-card p {
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+}
+
+.example-nav {
+  background: white;
+  padding: var(--spacing-md);
+  text-align: center;
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.example-list {
+  background: white;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.list-item {
+  padding: var(--spacing-md);
+  font-size: var(--font-size-sub-content);
+}
+
+.list-item:last-child {
+  box-shadow: none;
+}
+
+/* Code Examples */
+.code-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.code-example {
+  background: #f9f9f9;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+}
+
+.code-example h4 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+}
+
+.code-example pre {
+  background: var(--color-text-primary);
+  color: #90EE90;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  font-size: var(--font-size-sub-content);
+  line-height: var(--line-height-normal);
+}
+

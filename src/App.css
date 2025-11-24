@@ -1,0 +1,59 @@
+.App {
+  min-height: 100vh;
+}
+
+/* View Switcher */
+.view-switcher {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  gap: 8px;
+  z-index: 1000;
+  background-color: #ffffff;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(25, 1, 52, 0.15);
+}
+
+.view-button {
+  padding: 12px 20px;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #685879;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.view-button:hover {
+  background-color: #f5f5f5;
+  border-color: #b3abbc;
+  transform: translateY(-2px);
+}
+
+.view-button.active {
+  background-color: #ff2773;
+  color: #ffffff;
+  border-color: #ff2773;
+  box-shadow: 0 2px 10px rgba(255, 39, 115, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .view-switcher {
+    bottom: 16px;
+    right: 16px;
+    flex-direction: column;
+  }
+
+  .view-button {
+    font-size: 12px;
+    padding: 10px 16px;
+  }
+}

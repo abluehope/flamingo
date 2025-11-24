@@ -1,0 +1,195 @@
+/**
+ * Flamingo Design System - Global Styles
+ * 전역 스타일 정의
+ */
+
+/* CSS Custom Properties - CSS 변수로 컬러 정의 */
+:root {
+  /* Brand Colors */
+  --color-brand-primary: #ff2773;
+  --color-brand-primary-light: #ff4d95;
+  --color-brand-secondary: #2b1e70;
+  --color-brand-secondary-light: #252d9b;
+
+  /* Text Colors */
+  --color-text-primary: #190134;
+  --color-text-secondary: #685879;
+  --color-text-tertiary: #b3abbc;
+  --color-text-success: #5cc689;
+  --color-text-error: #ee7d52;
+  --color-text-white: #ffffff;
+  --color-text-link: #252d9b;
+
+  /* Element Colors */
+  --color-element-primary: #ffffff;
+  --color-element-secondary: #685879;
+  --color-element-tertiary: #b3abbc;
+  --color-element-success: #5cc689;
+  --color-element-error: #ee7d52;
+  --color-element-neutral: #eaeaea;
+  --color-element-overlay: rgba(43, 30, 112, 0.8);
+
+  /* Typography */
+  --font-family-primary: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+  
+  /* Font Sizes - Headings */
+  --font-size-h1: 32px;
+  --font-size-h2: 24px;
+  --font-size-h3: 20px;
+  --font-size-h4: 16px;
+  --font-size-h5: 14px;
+  --font-size-h6: 12px;
+  
+  /* Font Sizes - UI Content */
+  --font-size-main-content: 16px;
+  --font-size-sub-content: 14px;
+  --font-size-tiny-content: 12px;
+  
+  /* Font Sizes - Body */
+  --font-size-paragraph: 16px;
+  
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-weight-heavy: 900;
+  
+  /* Line Heights */
+  --line-height-tight: 1.4;
+  --line-height-normal: 1.6;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-bottom-1: 0px 2px 10px 0px rgba(25, 1, 52, 0.12);
+  --shadow-bottom-2: 0px 4px 10px 0px rgba(25, 1, 52, 0.16);
+  --shadow-top-1: 0px -2px 10px 0px rgba(25, 1, 52, 0.12);
+  --shadow-top-2: 0px -4px 10px 0px rgba(25, 1, 52, 0.16);
+  --shadow-border-bottom: inset 0px -1px 0px 0px #EAEAEA;
+  --shadow-border-top: inset 0px 1px 0px 0px #EAEAEA;
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-primary);
+  background-color: var(--color-element-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Styles - Headings */
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-tight);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-tight);
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-tight);
+}
+
+h4 {
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-tight);
+}
+
+h5 {
+  font-size: var(--font-size-h5);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-tight);
+}
+
+h6 {
+  font-size: var(--font-size-h6);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-tight);
+}
+
+/* Paragraph Styles */
+p {
+  font-size: var(--font-size-paragraph);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-normal);
+}
+
+a {
+  color: var(--color-text-link);
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-underline-position: from-font;
+  font-size: var(--font-size-paragraph);
+  line-height: var(--line-height-normal);
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* Utility Classes */
+.text-primary {
+  color: var(--color-text-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+.text-success {
+  color: var(--color-text-success);
+}
+
+.text-error {
+  color: var(--color-text-error);
+}
+
+.text-white {
+  color: var(--color-text-white);
+}
+
+.bg-brand-primary {
+  background-color: var(--color-brand-primary);
+}
+
+.bg-brand-secondary {
+  background-color: var(--color-brand-secondary);
+}
+
+.bg-neutral {
+  background-color: var(--color-element-neutral);
+}
+

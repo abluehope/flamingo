@@ -1,0 +1,235 @@
+/**
+ * Flamingo Design System - Toggle (Switch) Styles
+ * 토글 스위치 컴포넌트 스타일
+ */
+
+.flamingo-toggle-container {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.flamingo-toggle-container--label-left {
+  flex-direction: row;
+}
+
+.flamingo-toggle-container--label-right {
+  flex-direction: row;
+}
+
+/* Wrapper (Label for input) */
+.flamingo-toggle-wrapper {
+  display: inline-flex;
+  cursor: pointer;
+  user-select: none;
+}
+
+.flamingo-toggle-wrapper--disabled {
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+/* Hidden Native Checkbox */
+.flamingo-toggle {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Track (Background) */
+.flamingo-toggle__track {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-element-secondary);
+  border-radius: 24px;
+  transition: background-color 0.3s ease;
+  padding: 2px;
+}
+
+/* Track Sizes */
+.flamingo-toggle__track--small {
+  width: 44px;
+  height: 24px;
+}
+
+.flamingo-toggle__track--medium {
+  width: 54px;
+  height: 28px;
+}
+
+.flamingo-toggle__track--large {
+  width: 64px;
+  height: 32px;
+}
+
+/* Hover State */
+.flamingo-toggle-wrapper:hover:not(.flamingo-toggle-wrapper--disabled)
+  .flamingo-toggle__track {
+  background-color: var(--color-element-secondary);
+  opacity: 0.9;
+}
+
+/* Checked State (ON) */
+.flamingo-toggle:checked ~ .flamingo-toggle__track {
+  background-color: var(--color-brand-primary);
+}
+
+.flamingo-toggle-wrapper:hover:not(.flamingo-toggle-wrapper--disabled)
+  .flamingo-toggle:checked
+  ~ .flamingo-toggle__track {
+  background-color: var(--color-brand-primary);
+  opacity: 0.9;
+}
+
+/* Disabled State */
+.flamingo-toggle:disabled ~ .flamingo-toggle__track {
+  background-color: var(--color-element-tertiary);
+  cursor: not-allowed;
+}
+
+/* Disabled + Checked */
+.flamingo-toggle:disabled:checked ~ .flamingo-toggle__track {
+  background-color: var(--color-element-tertiary);
+}
+
+/* Thumb (Circle) */
+.flamingo-toggle__thumb {
+  position: absolute;
+  background-color: var(--color-element-primary);
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+/* Thumb Sizes */
+.flamingo-toggle__thumb--small {
+  width: 20px;
+  height: 20px;
+  left: 2px;
+}
+
+.flamingo-toggle__thumb--medium {
+  width: 24px;
+  height: 24px;
+  left: 2px;
+}
+
+.flamingo-toggle__thumb--large {
+  width: 28px;
+  height: 28px;
+  left: 2px;
+}
+
+/* Thumb Position when Checked */
+.flamingo-toggle:checked
+  ~ .flamingo-toggle__track
+  .flamingo-toggle__thumb--small {
+  transform: translateX(20px);
+}
+
+.flamingo-toggle:checked
+  ~ .flamingo-toggle__track
+  .flamingo-toggle__thumb--medium {
+  transform: translateX(26px);
+}
+
+.flamingo-toggle:checked
+  ~ .flamingo-toggle__track
+  .flamingo-toggle__thumb--large {
+  transform: translateX(32px);
+}
+
+/* ON/OFF Text */
+.flamingo-toggle__text {
+  font-family: var(--font-family-primary);
+  font-size: 10px;
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  color: var(--color-text-white);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Medium size text */
+.flamingo-toggle__track--medium .flamingo-toggle__text {
+  font-size: 11px;
+}
+
+/* Large size text */
+.flamingo-toggle__track--large .flamingo-toggle__text {
+  font-size: 12px;
+}
+
+/* OFF Text (visible when unchecked) */
+.flamingo-toggle__text--off {
+  opacity: 1;
+  padding-right: 4px;
+}
+
+.flamingo-toggle:checked ~ .flamingo-toggle__track .flamingo-toggle__text--off {
+  opacity: 0;
+}
+
+/* ON Text (visible when checked) */
+.flamingo-toggle__text--on {
+  opacity: 0;
+  padding-left: 4px;
+}
+
+.flamingo-toggle:checked ~ .flamingo-toggle__track .flamingo-toggle__text--on {
+  opacity: 1;
+}
+
+/* Disabled Text */
+.flamingo-toggle:disabled ~ .flamingo-toggle__track .flamingo-toggle__text {
+  color: var(--color-text-white);
+  opacity: 0.6;
+}
+
+/* Focus State */
+.flamingo-toggle:focus-visible ~ .flamingo-toggle__track {
+  outline: 2px solid var(--color-brand-primary);
+  outline-offset: 2px;
+}
+
+/* External Label */
+.flamingo-toggle__label {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.flamingo-toggle-wrapper--disabled ~ .flamingo-toggle__label,
+.flamingo-toggle-wrapper--disabled .flamingo-toggle__label {
+  color: var(--color-text-tertiary);
+  cursor: not-allowed;
+}
+
+/* Animation */
+@keyframes toggleSwitch {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.flamingo-toggle:checked ~ .flamingo-toggle__track .flamingo-toggle__thumb {
+  animation: toggleSwitch 0.3s ease;
+}

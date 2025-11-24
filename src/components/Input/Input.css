@@ -1,0 +1,189 @@
+/**
+ * Flamingo Design System - Input Styles
+ * 입력 필드 컴포넌트 스타일
+ */
+
+.flamingo-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.flamingo-input-container--full-width {
+  width: 100%;
+}
+
+/* Label */
+.flamingo-input__label {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-tight);
+}
+
+/* Input Wrapper */
+.flamingo-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-element-primary);
+  border: 1px solid var(--color-text-tertiary);
+  border-radius: 24px;
+  transition: all 0.2s ease;
+}
+
+.flamingo-input-wrapper:hover:not(.flamingo-input-wrapper--disabled) {
+  border-color: var(--color-text-secondary);
+}
+
+.flamingo-input-wrapper--focused {
+  border-width: 2px;
+  border-color: var(--color-text-secondary);
+}
+
+/* States */
+.flamingo-input-wrapper--error {
+  border-color: var(--color-element-error);
+}
+
+.flamingo-input-wrapper--success {
+  border-color: var(--color-element-success);
+}
+
+.flamingo-input-wrapper--disabled {
+  background-color: var(--color-element-neutral);
+  border-color: var(--color-text-tertiary);
+  cursor: not-allowed;
+}
+
+/* Input */
+.flamingo-input {
+  flex: 1;
+  height: 38px;
+  padding: 8px 16px;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-secondary);
+  background: transparent;
+  border: none;
+  outline: none;
+  border-radius: 24px;
+}
+
+.flamingo-input::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 0.7;
+}
+
+.flamingo-input:disabled {
+  cursor: not-allowed;
+  color: var(--color-text-secondary);
+}
+
+/* When input has an icon */
+.flamingo-input-wrapper:has(.flamingo-input__icon) .flamingo-input {
+  padding-right: 52px;
+}
+
+/* Icon */
+.flamingo-input__icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+.flamingo-input__icon--button {
+  pointer-events: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.2s ease;
+}
+
+.flamingo-input__icon--button:hover {
+  opacity: 0.7;
+}
+
+.flamingo-input__icon--error {
+  color: var(--color-element-error);
+}
+
+.flamingo-input__icon--success {
+  color: var(--color-element-success);
+}
+
+.flamingo-input__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Messages */
+.flamingo-input__message {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  line-height: var(--line-height-tight);
+  margin: 0;
+}
+
+.flamingo-input__message--error {
+  color: var(--color-element-error);
+}
+
+.flamingo-input__message--success {
+  color: var(--color-element-success);
+}
+
+/* Autofill styles */
+.flamingo-input:-webkit-autofill,
+.flamingo-input:-webkit-autofill:hover,
+.flamingo-input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-text-secondary);
+  -webkit-box-shadow: 0 0 0 1000px var(--color-element-primary) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.flamingo-input-wrapper--disabled .flamingo-input:-webkit-autofill,
+.flamingo-input-wrapper--disabled .flamingo-input:-webkit-autofill:hover,
+.flamingo-input-wrapper--disabled .flamingo-input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--color-element-neutral) inset;
+}
+
+/* Remove default date input calendar icon in webkit browsers */
+.flamingo-input[type='date']::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  position: absolute;
+  right: 16px;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/* Remove default search input clear button */
+.flamingo-input[type='search']::-webkit-search-cancel-button {
+  display: none;
+}
+
+/* Remove number input spinner */
+.flamingo-input[type='number']::-webkit-inner-spin-button,
+.flamingo-input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.flamingo-input[type='number'] {
+  -moz-appearance: textfield;
+}
+

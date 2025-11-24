@@ -1,0 +1,204 @@
+/**
+ * Flamingo Design System - Textarea Styles
+ * 텍스트 영역 컴포넌트 스타일
+ */
+
+.flamingo-textarea-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.flamingo-textarea-container--full-width {
+  width: 100%;
+}
+
+/* Label */
+.flamingo-textarea__label {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-tight);
+}
+
+/* Textarea Wrapper */
+.flamingo-textarea-wrapper {
+  position: relative;
+  display: flex;
+  background-color: var(--color-element-primary);
+  border: 1px solid var(--color-text-tertiary);
+  border-radius: 24px;
+  transition: all 0.2s ease;
+}
+
+.flamingo-textarea-wrapper:hover:not(.flamingo-textarea-wrapper--disabled) {
+  border-color: var(--color-text-secondary);
+}
+
+.flamingo-textarea-wrapper--focused {
+  border-width: 2px;
+  border-color: var(--color-text-secondary);
+}
+
+/* States */
+.flamingo-textarea-wrapper--error {
+  border-color: var(--color-element-error);
+}
+
+.flamingo-textarea-wrapper--success {
+  border-color: var(--color-element-success);
+}
+
+.flamingo-textarea-wrapper--disabled {
+  background-color: var(--color-element-neutral);
+  border-color: var(--color-text-tertiary);
+  cursor: not-allowed;
+}
+
+/* Textarea */
+.flamingo-textarea {
+  flex: 1;
+  min-height: 150px;
+  padding: 16px;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-secondary);
+  background: transparent;
+  border: none;
+  outline: none;
+  border-radius: 24px;
+}
+
+.flamingo-textarea::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 0.7;
+}
+
+.flamingo-textarea:disabled {
+  cursor: not-allowed;
+  color: var(--color-text-secondary);
+}
+
+/* Resize options */
+.flamingo-textarea--resize-none {
+  resize: none;
+}
+
+.flamingo-textarea--resize-vertical {
+  resize: vertical;
+}
+
+.flamingo-textarea--resize-horizontal {
+  resize: horizontal;
+}
+
+.flamingo-textarea--resize-both {
+  resize: both;
+}
+
+/* When textarea has an icon */
+.flamingo-textarea-wrapper:has(.flamingo-textarea__icon) .flamingo-textarea {
+  padding-right: 52px;
+}
+
+/* Icon */
+.flamingo-textarea__icon {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+.flamingo-textarea__icon--error {
+  color: var(--color-element-error);
+}
+
+.flamingo-textarea__icon--success {
+  color: var(--color-element-success);
+}
+
+.flamingo-textarea__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Footer */
+.flamingo-textarea__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  min-height: 20px;
+}
+
+/* Messages */
+.flamingo-textarea__message {
+  flex: 1;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  line-height: var(--line-height-tight);
+  margin: 0;
+}
+
+.flamingo-textarea__message--error {
+  color: var(--color-element-error);
+}
+
+.flamingo-textarea__message--success {
+  color: var(--color-element-success);
+}
+
+/* Character Count */
+.flamingo-textarea__char-count {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-tertiary);
+  line-height: var(--line-height-tight);
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Autofill styles */
+.flamingo-textarea:-webkit-autofill,
+.flamingo-textarea:-webkit-autofill:hover,
+.flamingo-textarea:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-text-secondary);
+  -webkit-box-shadow: 0 0 0 1000px var(--color-element-primary) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.flamingo-textarea-wrapper--disabled .flamingo-textarea:-webkit-autofill,
+.flamingo-textarea-wrapper--disabled .flamingo-textarea:-webkit-autofill:hover,
+.flamingo-textarea-wrapper--disabled .flamingo-textarea:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--color-element-neutral) inset;
+}
+
+/* Scrollbar styling */
+.flamingo-textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+.flamingo-textarea::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 24px;
+}
+
+.flamingo-textarea::-webkit-scrollbar-thumb {
+  background: var(--color-text-tertiary);
+  border-radius: 24px;
+}
+
+.flamingo-textarea::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary);
+}
+

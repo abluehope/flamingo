@@ -1,0 +1,105 @@
+/**
+ * Flamingo Design System - Card Styles
+ * 카드 컴포넌트 스타일
+ */
+
+.flamingo-card {
+  background-color: var(--color-element-primary);
+  border-radius: 24px;
+  transition: all 0.3s ease;
+}
+
+/* Padding Variants */
+.flamingo-card--padding-none {
+  padding: 0;
+}
+
+.flamingo-card--padding-small {
+  padding: var(--spacing-md);
+}
+
+.flamingo-card--padding-medium {
+  padding: var(--spacing-lg);
+}
+
+.flamingo-card--padding-large {
+  padding: var(--spacing-xl);
+}
+
+/* Full Width */
+.flamingo-card--full-width {
+  width: 100%;
+}
+
+/* Inline Variant (기본 - 테두리) */
+.flamingo-card--inline {
+  border: 1px solid var(--color-element-neutral);
+}
+
+/* Elevated Variant (섀도우) */
+.flamingo-card--elevated {
+  border: none;
+}
+
+.flamingo-card--elevation-1 {
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.flamingo-card--elevation-2 {
+  box-shadow: var(--shadow-bottom-2);
+}
+
+/* Outlined Variant */
+.flamingo-card--outlined {
+  border: 2px solid var(--color-text-tertiary);
+}
+
+/* Selected Variant */
+.flamingo-card--selected {
+  border: 3px solid var(--color-brand-primary);
+}
+
+/* Clickable */
+.flamingo-card--clickable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.flamingo-card--clickable:active {
+  transform: scale(0.98);
+}
+
+/* Hoverable */
+.flamingo-card--inline.flamingo-card--hoverable:hover {
+  border-color: var(--color-text-tertiary);
+}
+
+.flamingo-card--elevated.flamingo-card--elevation-1.flamingo-card--hoverable:hover {
+  box-shadow: var(--shadow-bottom-2);
+}
+
+.flamingo-card--elevated.flamingo-card--elevation-2.flamingo-card--hoverable:hover {
+  box-shadow: 0px 6px 14px 0px rgba(25, 1, 52, 0.2);
+}
+
+.flamingo-card--outlined.flamingo-card--hoverable:hover {
+  border-color: var(--color-text-secondary);
+}
+
+.flamingo-card--selected.flamingo-card--hoverable:hover {
+  border-color: var(--color-brand-primary-light);
+}
+
+/* Focus State */
+.flamingo-card--clickable:focus-visible {
+  outline: 2px solid var(--color-brand-primary);
+  outline-offset: 2px;
+}
+
+/* Disabled State (optional, can be added via className) */
+.flamingo-card--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+

@@ -1,0 +1,180 @@
+.toggle-showcase {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--spacing-xxl) var(--spacing-lg);
+}
+
+.toggle-showcase h1 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.toggle-section {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.toggle-section h2 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.toggle-section h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Demo Grid */
+.toggle-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.toggle-demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.toggle-demo-label {
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin: 0;
+}
+
+/* Hover demo - CSS hack to show hover state */
+.hover-demo .flamingo-toggle__track {
+  opacity: 0.9;
+}
+
+/* Examples */
+.toggle-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.toggle-example-box {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.toggle-example-box h3 {
+  margin-bottom: var(--spacing-md);
+}
+
+.toggle-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.toggle-list-horizontal {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-summary {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: #f9f9f9;
+  border-radius: var(--radius-sm);
+}
+
+.settings-summary p {
+  margin: var(--spacing-xs) 0;
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+}
+
+/* Large Examples Container */
+.examples-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.example-box {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.example-box h3 {
+  margin-bottom: var(--spacing-lg);
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-bold);
+}
+
+.settings-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: #f9f9f9;
+  border-radius: var(--radius-sm);
+}
+
+.setting-info {
+  flex: 1;
+}
+
+.setting-info h4 {
+  margin: 0 0 var(--spacing-xs) 0;
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+}
+
+.setting-info p {
+  margin: 0;
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-normal);
+}
+
+/* Code Examples */
+.code-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.code-example {
+  background: #f9f9f9;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+}
+
+.code-example h4 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+}
+
+.code-example pre {
+  background: var(--color-text-primary);
+  color: #90ee90;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  font-size: var(--font-size-sub-content);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}

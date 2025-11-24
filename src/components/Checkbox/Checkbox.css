@@ -1,0 +1,176 @@
+/**
+ * Flamingo Design System - Checkbox Styles
+ * 체크박스 컴포넌트 스타일
+ */
+
+.flamingo-checkbox-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.flamingo-checkbox-container--error .flamingo-checkbox__checkmark {
+  border-color: var(--color-element-error);
+}
+
+/* Wrapper (Label) */
+.flamingo-checkbox-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  cursor: pointer;
+  user-select: none;
+}
+
+.flamingo-checkbox-wrapper--disabled {
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+/* Hidden Native Checkbox */
+.flamingo-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Custom Checkmark */
+.flamingo-checkbox__checkmark {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  background-color: var(--color-element-primary);
+  border: 1px solid var(--color-text-tertiary);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+/* Icons */
+.flamingo-checkbox__icon {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  color: var(--color-element-primary);
+}
+
+.flamingo-checkbox__icon--check {
+  transform: scale(0.9);
+}
+
+.flamingo-checkbox__icon--minus {
+  transform: scale(0.9);
+}
+
+/* Hover State */
+.flamingo-checkbox-wrapper:hover:not(.flamingo-checkbox-wrapper--disabled) .flamingo-checkbox__checkmark {
+  border-color: var(--color-text-secondary);
+}
+
+/* Checked State */
+.flamingo-checkbox:checked ~ .flamingo-checkbox__checkmark {
+  background-color: var(--color-brand-primary);
+  border-color: var(--color-brand-primary);
+}
+
+.flamingo-checkbox:checked ~ .flamingo-checkbox__checkmark .flamingo-checkbox__icon--check {
+  opacity: 1;
+}
+
+/* Indeterminate State */
+.flamingo-checkbox--indeterminate ~ .flamingo-checkbox__checkmark {
+  background-color: var(--color-brand-primary);
+  border-color: var(--color-brand-primary);
+}
+
+.flamingo-checkbox--indeterminate ~ .flamingo-checkbox__checkmark .flamingo-checkbox__icon--minus {
+  opacity: 1;
+}
+
+.flamingo-checkbox--indeterminate ~ .flamingo-checkbox__checkmark .flamingo-checkbox__icon--check {
+  opacity: 0;
+}
+
+/* Disabled State */
+.flamingo-checkbox:disabled ~ .flamingo-checkbox__checkmark {
+  background-color: var(--color-element-neutral);
+  border-color: var(--color-text-tertiary);
+  cursor: not-allowed;
+}
+
+/* Disabled + Checked */
+.flamingo-checkbox:disabled:checked ~ .flamingo-checkbox__checkmark {
+  background-color: var(--color-element-neutral);
+  border-color: var(--color-text-tertiary);
+}
+
+.flamingo-checkbox:disabled:checked ~ .flamingo-checkbox__checkmark .flamingo-checkbox__icon--check {
+  color: #DEDEDE;
+  opacity: 1;
+}
+
+/* Disabled + Indeterminate */
+.flamingo-checkbox--indeterminate:disabled ~ .flamingo-checkbox__checkmark {
+  background-color: var(--color-element-neutral);
+  border-color: var(--color-text-tertiary);
+}
+
+.flamingo-checkbox--indeterminate:disabled ~ .flamingo-checkbox__checkmark .flamingo-checkbox__icon--minus {
+  color: #DEDEDE;
+  opacity: 1;
+}
+
+/* Focus State */
+.flamingo-checkbox:focus-visible ~ .flamingo-checkbox__checkmark {
+  outline: 2px solid var(--color-brand-primary);
+  outline-offset: 2px;
+}
+
+/* Label */
+.flamingo-checkbox__label {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+}
+
+.flamingo-checkbox-wrapper--disabled .flamingo-checkbox__label {
+  color: var(--color-text-tertiary);
+}
+
+/* Error Message */
+.flamingo-checkbox__error-message {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+  color: var(--color-element-error);
+  line-height: var(--line-height-tight);
+  margin: 0;
+  padding-left: calc(20px + var(--spacing-sm));
+}
+
+/* Animation */
+@keyframes checkboxCheck {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.flamingo-checkbox:checked ~ .flamingo-checkbox__checkmark .flamingo-checkbox__icon--check,
+.flamingo-checkbox--indeterminate ~ .flamingo-checkbox__checkmark .flamingo-checkbox__icon--minus {
+  animation: checkboxCheck 0.2s ease;
+}
+

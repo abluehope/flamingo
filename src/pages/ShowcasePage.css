@@ -1,0 +1,40 @@
+.showcase-page {
+  min-height: 100vh;
+}
+
+.showcase-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(25, 1, 52, 0.08);
+}
+
+.nav-button {
+  padding: 8px 16px;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #685879;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+  background-color: #f5f5f5;
+  border-color: #b3abbc;
+}
+
+.nav-button.active {
+  background-color: #ff2773;
+  color: #ffffff;
+  border-color: #ff2773;
+}
+

@@ -1,0 +1,138 @@
+.button-showcase {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--spacing-xxl) var(--spacing-lg);
+}
+
+.button-showcase h1 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.button-section {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.button-section h2 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.button-section h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-h4);
+}
+
+.button-group {
+  display: flex;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.button-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.button-label {
+  font-size: var(--font-size-sub-content);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.states-subsection {
+  margin-bottom: var(--spacing-xl);
+}
+
+.button-full-width-demo {
+  max-width: 400px;
+}
+
+/* Hover demo - CSS hack to show hover state */
+.hover-demo:not(:disabled) {
+  background-color: var(--color-brand-primary-light) !important;
+}
+
+.flamingo-button--secondary.hover-demo:not(:disabled) {
+  background-color: var(--color-brand-secondary-light) !important;
+}
+
+/* Examples */
+.examples-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.example-box {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-bottom-1);
+}
+
+.example-box h3 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+  font-weight: var(--font-weight-bold);
+}
+
+.example-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.example-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.example-input {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-element-neutral);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sub-content);
+}
+
+.example-input:focus {
+  outline: none;
+  border-color: var(--color-brand-primary);
+}
+
+.example-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+/* Code Examples */
+.code-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.code-example {
+  background: #f9f9f9;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+}
+
+.code-example h4 {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-main-content);
+}
+
+.code-example pre {
+  background: var(--color-text-primary);
+  color: #90EE90;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  font-size: var(--font-size-sub-content);
+  line-height: var(--line-height-normal);
+}
+
